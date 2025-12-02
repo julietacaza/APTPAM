@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.layout.HBox?>
+<?import javafx.scene.layout.VBox?>
+
+<AnchorPane prefHeight="830.0" prefWidth="1559.0" style="-fx-background-color: white; -fx-padding: 40;" xmlns="http://javafx.com/javafx/23.0.1" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.example.trabajos.EmpresasController">
+
+    <!-- Botón oculto para obtener referencia del Stage -->
+    <Button fx:id="botonCualquiera" managed="false" visible="false" />
+
+    <VBox alignment="CENTER" spacing="40" AnchorPane.bottomAnchor="0" AnchorPane.leftAnchor="0" AnchorPane.rightAnchor="0" AnchorPane.topAnchor="0">
+
+        <Label style="-fx-text-fill: #2c3e50; -fx-font-size: 28; -fx-font-weight: bold;" text="Panel de Empresas" />
+
+        <HBox alignment="CENTER" spacing="50">
+
+            <!-- Botón Llenar Formulario -->
+            <VBox alignment="CENTER" spacing="15">
+                <Button onAction="#onCrearFormularioClick" prefHeight="60" prefWidth="180" style="-fx-background-color: #27ae60; -fx-text-fill: white; -fx-font-size: 14; -fx-font-weight: bold; -fx-background-radius: 5;" text="Llenar formulario" />
+            </VBox>
+
+            <!-- Botón Abrir Formulario -->
+            <VBox alignment="CENTER" spacing="15">
+                <Button onAction="#onAbrirFormularioClick" prefHeight="60" prefWidth="180" style="-fx-background-color: #3498db; -fx-text-fill: white; -fx-font-size: 14; -fx-font-weight: bold; -fx-background-radius: 5;" text="Abrir formulario" />
+            </VBox>
+
+        </HBox>
+
+        <Button onAction="#onVolverClick" style="-fx-background-color: #95a5a6; -fx-text-fill: white; -fx-font-weight: bold; -fx-background-radius: 3; -fx-padding: 8 20;" text="Cerrar sesión" />
+
+    </VBox>
+
+</AnchorPane>
